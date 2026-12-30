@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software version and identify the VERSIONICS archive build used."
+type: software
+title: "vpg-abpre-toolkit"
+version: "0.1.19"
+date-released: "2026-12-30"
+license: MIT
+authors:
+  - family-names: "Nie"
+    given-names: "Chuanhao"
+  - family-names: "Nie"
+    given-names: "Chengyang"
+repository-code: "https://github.com/VERSIONICS/VERSIONICS-2026-0002"
+url: "https://github.com/VERSIONICS/VERSIONICS-2026-0002/releases/tag/v0.1.19"

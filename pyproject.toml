@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vpg-abpre-toolkit"
+version = "0.1.19"
+description = "Operation-cost models and synthetic carbon-aware dispatch experiments"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Chuanhao Nie"}, {name = "Chengyang Nie"}]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7", "py_ecc>=6.0.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.urls]
+Repository = "https://github.com/VERSIONICS/VERSIONICS-2026-0002"
+Release = "https://github.com/VERSIONICS/VERSIONICS-2026-0002/releases/tag/v0.1.19"
+
+[tool.setuptools]
+packages = ["vpg_abpre_toolkit"]
